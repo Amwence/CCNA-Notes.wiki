@@ -1,0 +1,1 @@
+This is page 2 pretty obvious I don't know how to use Github. I put all my notes in the code portion and to be honest I don't really want to change it now. 
